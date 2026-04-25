@@ -1,0 +1,11 @@
+backend/uploads/
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+*.db
+.superpowers/
+node_modules/
+frontend/dist/
+.env
+.DS_Store
